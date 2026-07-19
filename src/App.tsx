@@ -236,7 +236,7 @@ export default function App() {
           {/* Google Drive Quick Access & Clock */}
           <div className="flex items-center gap-3">
             <a
-              href="https://drive.google.com/drive/folders/1bcNpWsRRFiL4ELsT_OZ5VP0R8CtjVSCr"
+              href="https://drive.google.com/drive/folders/1WtHG3Fus4I3c0brLqcdC2qfMeFlZeIPw?usp=drive_link"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 bg-amber-50 border border-amber-100 hover:bg-amber-100 hover:border-amber-200 text-amber-800 hover:text-amber-900 px-3.5 py-1.5 rounded-xl text-xs font-semibold shadow-xs transition duration-150 cursor-pointer"
