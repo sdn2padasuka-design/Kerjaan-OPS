@@ -1,0 +1,6 @@
+{
+  "name": "OPS HUB",
+  "description": "Pusat kendali terpadu untuk Operator Sekolah yang mengintegrasikan 19 aplikasi kerja harian seperti Dapodik, BOSP, Atisisbada, VerVal, SimPKB, dan manajemen administrasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
